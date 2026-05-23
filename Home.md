@@ -4,12 +4,12 @@ AI Debugger Assistant is an autonomous code debugging tool built with the MERN s
 
 ## Pages
 
-- [[Getting Started](https://claude.ai/chat/Getting-Started)](Getting-Started)
-- [[Architecture](https://claude.ai/chat/Architecture)](Architecture)
-- [[MCP Server](https://claude.ai/chat/MCP-Server)](MCP-Server)
-- [[Authentication](https://claude.ai/chat/Authentication)](Authentication)
-- [[API Reference](https://claude.ai/chat/API-Reference)](API-Reference)
-- [[Deployment](https://claude.ai/chat/Deployment)](Deployment)
+- (Getting-Started)
+- (Architecture)
+- (MCP-Server)
+- (Authentication)
+- (API-Reference)
+- (Deployment)
 
 ## How it works
 
