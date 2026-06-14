@@ -10,7 +10,7 @@ AI Debugger Assistant is an autonomous code debugging tool built with the MERN s
 - (Authentication)
 - (API-Reference)
 - (Deployment)
-
+- (Email Service)
 ## How it works
 
 The user uploads a ZIP file and a debug prompt. The backend extracts the project and starts an AI agent loop powered by Groq AI. The agent calls MCP tools to inspect the project step by step — listing files, reading code, running commands, and writing fixes. Once the agent has enough information, it returns a final debug report to the user.
